@@ -26,7 +26,7 @@ ConnectionSpec spec = new ConnectionSpec.Builder(ConnectionSpec.MODERN_TLS)
           CipherSuite.TLS_DHE_RSA_WITH_AES_128_GCM_SHA256)
     .build();
 
-OkHttpClient client = new OkHttpClient.Builder() 
+OkHttpClient client = new OkHttpClient.newBuilder() 
     .connectionSpecs(Collections.singletonList(spec))
     .build();
 ```
